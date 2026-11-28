@@ -26,10 +26,14 @@ SECRET_KEY = os.environ.get('django-insecure-uiv@$_iw5w&mj+!+nqo)ki^%v@12%(h$bi@
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DEBUG', 'False').lower() == 'true'
 
+
 ALLOWED_HOSTS = [
     '127.0.0.1',
     'localhost',
-    'my-portfolio-ikxf.onrender.com',
+] + [
+    host.strip()
+    for host in os.environ.get('ALLOWED_HOSTS', '').split(',')
+    if host.strip()
 ]
 
 # Application definition
