@@ -26,7 +26,11 @@ SECRET_KEY = 'django-insecure-uiv@$_iw5w&mj+!+nqo)ki^%v@12%(h$bi@1+mg^u7a+4il*43
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    '127.0.0.1',
+    'localhost',
+    'my-portfolio-ikxf.onrender.com',
+]
 
 
 # Application definition
