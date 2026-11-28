@@ -1,0 +1,1080 @@
+
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Student Developer</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+          rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'main/css/style.css' %}">
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="#home">
+            My<span>Portfolio.</span>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarMenu">
+
+            <i class="bi bi-list"></i>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#education">Education</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills">Skills</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Projects</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#certifications">Certificates</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+                <li class="nav-item ms-lg-3">
+                    <a href="#contact" class="btn btn-primary-custom">
+                        Hire Me
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- ================= HOME SECTION ================= -->
+
+<section id="home" class="hero-section">
+
+    <div class="container">
+
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-7 hero-content">
+
+                <span class="welcome-text">
+                    <i class="bi bi-stars"></i>
+                    Welcome To My Portfolio
+                </span>
+
+                <h1>
+                    Hi, I'm <span>Sudipta Bera</span>
+                </h1>
+
+                <h2>
+                    I'm a <span id="typing-text"></span>
+                </h2>
+
+                <p>
+                    I am a passionate Computer Science student
+                    interested in web development, programming
+                    and creating modern digital experiences.
+                    I love learning new technologies and
+                    building creative projects.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn btn-primary-custom">
+                        View My Work
+                        <i class="bi bi-arrow-up-right"></i>
+                    </a>
+
+                    <a href="/media/resume/my_resume.pdf"
+                       class="btn btn-outline-custom"
+                       target="_blank">
+
+                        Download CV
+                        <i class="bi bi-download"></i>
+
+                    </a>
+
+                </div>
+
+                <div class="social-links">
+
+                    <a href="https://github.com/Sudipta-Bera2006" target="_blank">
+                        <i class="bi bi-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/sudipta-bera-4048b92b8/" target="_blank">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/sudipta__bera2006/" target="_blank">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+
+                    <a href="mailto:sudiptabera685@gmail.com">
+                        <i class="bi bi-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-5 text-center">
+
+                <div class="profile-wrapper">
+
+                    <div class="profile-circle">
+
+                        <img src="{% static 'main/images/profile.jpg' %}"
+                             alt="My Profile Picture"
+                             class="profile-image">
+
+                    </div>
+
+                    <div class="floating-card card-one">
+                        <i class="bi bi-code-slash"></i>
+                        Web Developer
+                    </div>
+
+                    <div class="floating-card card-two">
+                        <i class="bi bi-mortarboard"></i>
+                        Student
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>GET TO KNOW ME</span>
+
+            <h2>About <span>Me</span></h2>
+
+            <p>A little introduction about myself.</p>
+
+        </div>
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-5">
+
+                <div class="about-image">
+
+                    <img src="{% static 'main/images/profile.jpg' %}"
+                         alt="About Me">
+
+                    <div class="experience-box">
+                        <h3>100%</h3>
+                        <p>Passion for Learning</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7">
+
+                <div class="about-content">
+
+                    <h3>
+                        I'm a Passionate
+                        <span>Student Developer</span>
+                    </h3>
+
+                    <p>
+                        Hello! My name is Sudipta Bera. I am a
+                        Computer Science student with a strong
+                        interest in software development and
+                        modern web technologies.
+                    </p>
+
+                    <p>
+                        I enjoy developing websites and
+                        applications using HTML, CSS,
+                        JavaScript, Bootstrap, Python,
+                        Django and Java. I always try to
+                        improve my technical skills through
+                        practical projects and continuous learning.
+                    </p>
+
+                    <div class="about-details">
+
+                        <div>
+                            <strong>Name:</strong>
+                            <span>Sudipta Bera</span>
+                        </div>
+
+                        <div>
+                            <strong>Email:</strong>
+                            <span>sudiptabera685@gmail.com</span>
+                        </div>
+
+                        <div>
+                            <strong>Location:</strong>
+                            <span>Haldia, West Bengal, India</span>
+                        </div>
+
+                        <div>
+                            <strong>Education:</strong>
+                            <span>Bachelor of Science in Information Technology Student</span>
+                        </div>
+
+                    </div>
+
+                    <a href="#contact" class="btn btn-primary-custom mt-4">
+                        Let's Talk
+                        <i class="bi bi-chat-dots"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EDUCATION SECTION ================= -->
+
+<section id="education" class="section-padding dark-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>MY JOURNEY</span>
+
+            <h2>My <span>Education</span></h2>
+
+            <p>My academic background and qualifications.</p>
+
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+                    <i class="bi bi-mortarboard"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2024 - Present
+                    </span>
+
+                    <h3>Bachelor's Degree</h3>
+
+                    <h5>Your College Name</h5>
+
+                    <p>
+                        Currently pursuing my degree in
+                        Computer Science / Computer Applications.
+                        Learning programming, database management
+                        and software development.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+                    <i class="bi bi-book"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2022 - 2024
+                    </span>
+
+                    <h3>Higher Secondary Education</h3>
+
+                    <h5>Your School Name</h5>
+
+                    <p>
+                        Completed higher secondary education
+                        with an interest in science and technology.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="timeline-item">
+
+                <div class="timeline-icon">
+                    <i class="bi bi-journal-bookmark"></i>
+                </div>
+
+                <div class="timeline-content">
+
+                    <span class="timeline-date">
+                        2020 - 2022
+                    </span>
+
+                    <h3>Secondary Education</h3>
+
+                    <h5>Your School Name</h5>
+
+                    <p>
+                        Completed secondary education and
+                        developed an interest in computers
+                        and technology.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SKILLS SECTION ================= -->
+
+<section id="skills" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>WHAT I KNOW</span>
+
+            <h2>My <span>Skills</span></h2>
+
+            <p>Technologies and tools I work with.</p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-code-slash skill-icon"></i>
+
+                    <h3>Frontend Development</h3>
+
+                    <p>HTML5, CSS3, JavaScript and Bootstrap.</p>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-server skill-icon"></i>
+
+                    <h3>Backend Development</h3>
+
+                    <p>Building server-side applications.</p>
+
+                    <div class="skill-tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                        <span>Java</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-database skill-icon"></i>
+
+                    <h3>Database</h3>
+
+                    <p>Database design and data management.</p>
+
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                        <span>SQLite</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-tools skill-icon"></i>
+
+                    <h3>Development Tools</h3>
+
+                    <p>Tools used for software development.</p>
+
+                    <div class="skill-tags">
+                        <span>VS Code</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-braces skill-icon"></i>
+
+                    <h3>Programming</h3>
+
+                    <p>Programming fundamentals and OOP.</p>
+
+                    <div class="skill-tags">
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>OOP</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="skill-card">
+
+                    <i class="bi bi-lightbulb skill-icon"></i>
+
+                    <h3>Other Skills</h3>
+
+                    <p>Personal and professional abilities.</p>
+
+                    <div class="skill-tags">
+                        <span>Problem Solving</span>
+                        <span>Teamwork</span>
+                        <span>Communication</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= SERVICES SECTION ================= -->
+
+<section id="services" class="section-padding dark-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>WHAT I CAN DO</span>
+
+            <h2>My <span>Services</span></h2>
+
+            <p>Areas where I enjoy working and creating solutions.</p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="service-card">
+
+                    <i class="bi bi-window"></i>
+
+                    <h3>Web Development</h3>
+
+                    <p>
+                        Creating responsive and modern websites
+                        using HTML, CSS, JavaScript and Bootstrap.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="service-card">
+
+                    <i class="bi bi-database-gear"></i>
+
+                    <h3>Backend Development</h3>
+
+                    <p>
+                        Developing web applications using
+                        Python, Django and database technologies.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="service-card">
+
+                    <i class="bi bi-laptop"></i>
+
+                    <h3>Web Design</h3>
+
+                    <p>
+                        Designing attractive user interfaces
+                        with modern layouts and interactive elements.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>MY RECENT WORK</span>
+
+            <h2>My <span>Projects</span></h2>
+
+            <p>Some of the projects I have developed.</p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="{% static 'main/images/project1.jpg' %}"
+                             alt="Online Bookstore">
+
+                        <div class="project-overlay">
+                            <a href="#" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Django Web Application
+                        </span>
+
+                        <h3>Online Bookstore - Bookly</h3>
+
+                        <p>
+                            An online bookstore where users
+                            can browse books, search products,
+                            manage carts and purchase books.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Django</span>
+                            <span>Python</span>
+                            <span>Bootstrap</span>
+                            <span>MySQL</span>
+                        </div>
+
+                        <a href="https://github.com/" target="_blank"
+                           class="project-link">
+
+                            View Project
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="{% static 'main/images/project2.jpg' %}"
+                             alt="Calculator Application">
+
+                        <div class="project-overlay">
+                            <a href="#" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Java Application
+                        </span>
+
+                        <h3>Calculator Application</h3>
+
+                        <p>
+                            A desktop calculator built using
+                            Java Swing with arithmetic
+                            operations and a simple interface.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>Java</span>
+                            <span>Swing</span>
+                            <span>OOP</span>
+                        </div>
+
+                        <a href="https://github.com/" target="_blank"
+                           class="project-link">
+
+                            View Project
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="project-card">
+
+                    <div class="project-image">
+
+                        <img src="{% static 'main/images/project3.jpg' %}"
+                             alt="Login Registration System">
+
+                        <div class="project-overlay">
+                            <a href="#" target="_blank">
+                                <i class="bi bi-box-arrow-up-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="project-content">
+
+                        <span class="project-category">
+                            Web Development
+                        </span>
+
+                        <h3>Login & Registration System</h3>
+
+                        <p>
+                            A responsive user authentication
+                            interface with login, registration
+                            and form validation.
+                        </p>
+
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="https://github.com/" target="_blank"
+                           class="project-link">
+
+                            View Project
+                            <i class="bi bi-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CERTIFICATIONS SECTION ================= -->
+
+<section id="certifications" class="section-padding dark-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>MY ACHIEVEMENTS</span>
+
+            <h2>My <span>Certifications</span></h2>
+
+            <p>Courses and certifications I have completed.</p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="certificate-card">
+
+                    <i class="bi bi-award"></i>
+
+                    <h3>Python Programming</h3>
+
+                    <p>Python programming fundamentals and concepts.</p>
+
+                    <span>Certificate 01</span>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="certificate-card">
+
+                    <i class="bi bi-patch-check"></i>
+
+                    <h3>Web Development</h3>
+
+                    <p>HTML, CSS, JavaScript and responsive design.</p>
+
+                    <span>Certificate 02</span>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="certificate-card">
+
+                    <i class="bi bi-trophy"></i>
+
+                    <h3>Java Programming</h3>
+
+                    <p>Object-oriented programming using Java.</p>
+
+                    <span>Certificate 03</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact" class="section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>GET IN TOUCH</span>
+
+            <h2>Contact <span>Me</span></h2>
+
+            <p>Have a project or opportunity? Let's connect!</p>
+
+        </div>
+
+        <div class="row g-5">
+
+            <div class="col-lg-5">
+
+                <div class="contact-info">
+
+                    <h3>Let's Work Together</h3>
+
+                    <p>
+                        Feel free to contact me for projects,
+                        internships, collaborations or
+                        any professional opportunities.
+                    </p>
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h5>Email</h5>
+                            <p>sudiptabera685@gmail.com</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+
+                        <div>
+                            <h5>Location</h5>
+                            <p>Haldia, West Bengal, India</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-github"></i>
+                        </div>
+
+                        <div>
+                            <h5>GitHub</h5>
+                            <p>github.com/Sudipta-Bera2006</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-item">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-linkedin"></i>
+                        </div>
+
+                        <div>
+                            <h5>LinkedIn</h5>
+                            <p>linkedin.com/in/Sudipta Bera</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-7">
+
+                <div class="contact-form-wrapper">
+
+                    <h3>Send Me a Message</h3>
+
+                    {% if messages %}
+
+                        {% for message in messages %}
+
+                            <div class="alert alert-success">
+                                {{ message }}
+                            </div>
+
+                        {% endfor %}
+
+                    {% endif %}
+
+                    <form method="POST" action="{% url 'home' %}">
+
+                        {% csrf_token %}
+
+                        {% for field in form %}
+
+                            <div class="mb-3">
+
+                                <label class="form-label">
+                                    {{ field.label }}
+                                </label>
+
+                                {{ field }}
+
+                                {% for error in field.errors %}
+
+                                    <small class="text-danger">
+                                        {{ error }}
+                                    </small>
+
+                                {% endfor %}
+
+                            </div>
+
+                        {% endfor %}
+
+                        <button type="submit"
+                                class="btn btn-primary-custom w-100">
+
+                            Send Message
+                            <i class="bi bi-send"></i>
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-content">
+
+            <a href="#home" class="navbar-brand">
+                My<span>Portfolio.</span>
+            </a>
+
+            <p>
+                Designed and Developed with
+                <i class="bi bi-heart-fill"></i>
+                by Sudipta Bera.
+            </p>
+
+            <div class="footer-social">
+
+                <a href="https://github.com/Sudipta-Bera2006" target="_blank">
+                    <i class="bi bi-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/sudipta-bera-4048b92b8/" target="_blank">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+
+                <a href="mailto:sudiptabera685@gmail.com">
+                    <i class="bi bi-envelope"></i>
+                </a>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>
+                    &copy; 2026 Your Name. All Rights Reserved.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- BACK TO TOP -->
+
+<a href="#home" class="back-to-top" id="backToTop">
+    <i class="bi bi-arrow-up"></i>
+</a>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+
+<script src="{% static 'main/js/script.js' %}"></script>
+
+</body>
+
+</html>
