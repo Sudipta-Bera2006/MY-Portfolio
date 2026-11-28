@@ -21,17 +21,16 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-uiv@$_iw5w&mj+!+nqo)ki^%v@12%(h$bi@1+mg^u7a+4il*43'
+SECRET_KEY = os.environ.get('django-insecure-uiv@$_iw5w&mj+!+nqo)ki^%v@12%(h$bi@1+mg^u7a+4il*43')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = os.environ.get('DEBUG', 'False').lower() == 'true'
 
 ALLOWED_HOSTS = [
     '127.0.0.1',
     'localhost',
     'my-portfolio-ikxf.onrender.com',
 ]
-
 
 # Application definition
 
