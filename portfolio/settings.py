@@ -21,10 +21,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/6.1/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = os.environ.get('django-insecure-uiv@$_iw5w&mj+!+nqo)ki^%v@12%(h$bi@1+mg^u7a+4il*43')
+SECRET_KEY = os.environ.get('SECRET_KEY','django-insecure-uiv@$_iw5w&mj+!+nqo)ki^%v@12%(h$bi@1+mg^u7a+4il*43')
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = False
+DEBUG = os.environ.get('DEBUG', 'False').lower() == 'true'
 
 ALLOWED_HOSTS = [
     '127.0.0.1',
@@ -157,5 +157,3 @@ STORAGES = {
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
-
-ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '192.168.1.7']
