@@ -1,4 +1,5 @@
 from django.db import models
+from cloudinary_storage.storage import MediaCloudinaryStorage
 
 # Create your models here.
 
@@ -30,7 +31,7 @@ class Profile(models.Model):
     location = models.CharField(max_length=200, blank=True)
     education_summary = models.CharField(max_length=250, blank=True)
     profile_image = models.ImageField(upload_to="portfolio/", blank=True, null=True)
-    resume = models.FileField(upload_to="resume/", blank=True, null=True)
+    resume = models.FileField(upload_to="resume/", storage=MediaCloudinaryStorage(), blank=True, null=True)
     github_url = models.URLField(blank=True)
     linkedin_url = models.URLField(blank=True)
     instagram_url = models.URLField(blank=True)
